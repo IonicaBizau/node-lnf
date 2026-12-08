@@ -1,7 +1,7 @@
 {
   "name": "lnf",
   "version": "1.3.12",
-  "description": "Creates or overrides symlinks.",
+  "description": "Creates or atomically overrides symlinks (temporary symlink + rename).",
   "main": "lib/index.js",
   "directories": {
     "example": "example",
